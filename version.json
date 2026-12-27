@@ -8,6 +8,7 @@
   ],
   "publishedAt": "2026-12-27",
   "mirrors": {
+    "gitee": "https://gitee.com/kill_monjer/SigninHub-Releases/releases/download/v4.22/SigninHub-v4.22-release-signed.apk",
     "github": "https://github.com/KILLMONJER/SigninHub-Releases/releases/download/v4.22/SigninHub-v4.22-release-signed.apk"
   }
 }
