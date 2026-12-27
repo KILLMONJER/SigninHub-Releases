@@ -1,0 +1,13 @@
+{
+  "versionCode": 422,
+  "versionName": "4.22",
+  "size": 12217925,
+  "sha256": "a8ea038e0243296099cff5bf9563dc57b03a3074b6bc7e1d674beb4dc3f202a8",
+  "notes": [
+    "桌面图标里的圆环缩小了"
+  ],
+  "publishedAt": "2026-12-27",
+  "mirrors": {
+    "github": "https://github.com/KILLMONJER/SigninHub-Releases/releases/download/v4.22/SigninHub-v4.22-release-signed.apk"
+  }
+}
