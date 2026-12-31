@@ -1,20 +1,18 @@
 {
-  "versionCode": 423,
-  "versionName": "4.23",
-  "size": 12218805,
-  "sha256": "1559242b35a34aba5ee0cbd02881a96cb2c6e6552954d7dd184e1ecf49b14803",
+  "versionCode": 424,
+  "versionName": "4.24",
+  "size": 12330161,
+  "sha256": "a13f490277944b6ab0e713051ed7722624d60ba165e0b70bda38f4d47d9d2144",
   "notes": [
-    "底栏长按不再震动、不弹黑框",
-    "点底栏不再出现直角灰黑方块",
-    "所有按钮的按压反馈统一了",
-    "桌面图标精修，蓝环缩小了",
-    "通知栏小图标改成透明底单色对勾",
-    "应用内自动更新已启用",
-    "更新包双源备份，下载自动校验"
+    "全新「2027 新春」主题",
+    "福字与红包元素",
+    "「2027 新春」鎏金大字",
+    "桌面图标换成红金新春版",
+    "启动自动提醒新版本"
   ],
-  "publishedAt": "2026-12-27",
+  "publishedAt": "2026-12-31",
   "mirrors": {
-    "gitee": "https://gitee.com/kill_monjer/SigninHub-Releases/releases/download/v4.23/SigninHub-v4.23-release-signed.apk",
-    "github": "https://github.com/KILLMONJER/SigninHub-Releases/releases/download/v4.23/SigninHub-v4.23-release-signed.apk"
+    "gitee": "https://gitee.com/kill_monjer/SigninHub-Releases/releases/download/v4.24/SigninHub-v4.24-release-signed.apk",
+    "github": "https://github.com/KILLMONJER/SigninHub-Releases/releases/download/v4.24/SigninHub-v4.24-release-signed.apk"
   }
 }
